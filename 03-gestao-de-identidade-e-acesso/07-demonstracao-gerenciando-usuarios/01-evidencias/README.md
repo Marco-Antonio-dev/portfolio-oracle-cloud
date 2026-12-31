@@ -17,4 +17,4 @@ Registro da tela do Console referente à criação de usuários no Grupo Network
 
 Registro da evidência da criação do usuário netadmin01.
 
-![Evidência da criação do Usuário netadmin01](01-evidencia-usuario-netadmin01.png)
+![Evidência da criação do Usuário netadmin01](02-evidencia-usuario-netadmin01.png)
