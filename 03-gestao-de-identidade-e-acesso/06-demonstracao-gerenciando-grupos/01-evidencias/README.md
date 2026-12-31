@@ -24,11 +24,11 @@ Registro da tela para a entrada das informações das informações necessárias
 
 Registro da primeira evidencia da criação do grupo NetworkingAdmin
 
-![Evidência 1 da criação do Grupo NetworkingAdmin](03-evidencia-1-grupo-networkingadmin)
+![Evidência 1 da criação do Grupo NetworkingAdmin](03-evidencia-1-grupo-networkingadmin.png)
 
 
 2.4 - Evidência 2 da criação do grupo Networkadmin
 
 Registro da segunda evidencia da criação do grupo NetworkingAdmin
 
-![Evidência 2 da criação do Grupo NetworkingAdmin](04-evidencia-2-grupo-networkingadmin)
+![Evidência 2 da criação do Grupo NetworkingAdmin](04-evidencia-2-grupo-networkingadmin.png)
