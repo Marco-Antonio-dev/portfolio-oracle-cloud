@@ -26,7 +26,7 @@ Registro da seleção do compartimento OCI_AA_Demos para o Domínio AA-demo
 
 Registro da tela de desabilitação da região de recuperação de desastre
 
-![Etapa3 - Desabilitação da região para recuperação de desastre] (03-desabilitacao-recuperacao-desastre.png)
+![Etapa3 - Desabilitação da região para recuperação de desastre](03-desabilitacao-recuperacao-desastre.png)
 
 
 2.4- Etapa final para a criação do Domínio AA-demo etapa 4
