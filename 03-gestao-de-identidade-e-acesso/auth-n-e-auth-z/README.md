@@ -1,4 +1,4 @@
-# 03 - Gestão de Identidade e Acesso - 05 - •	Auth N e Auth Z
+# 03 - Gestão de Identidade e Acesso - 05 - Auth N e Auth Z
 
 ## 1. Objetivo
 
